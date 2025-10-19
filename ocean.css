@@ -1,0 +1,336 @@
+@font-face {
+  font-family: yash;
+  src: url("./Rubik/Rubik-Italic-VariableFont_wght.ttf");
+}
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+}
+main section.box1 {
+  height: 100%;
+  font-family: "yash";
+  width: 100%;
+  padding: 10px;
+  background: url("./photo-1665096052182-b3431cde4796.avif");
+  background-position: center;
+  background-size: cover;
+}
+main section.box1 nav {
+  height: 10%;
+  width: 100%;
+  display: flex;
+  padding: 10px;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.5rem;
+}
+main section.box1 nav .other {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  gap: 2rem;
+  color: white;
+  font-size: 0.8rem;
+  align-items: center;
+}
+main section.box1 nav .other #btn {
+  border: 1px solid white;
+  padding: 0.6rem 1rem;
+  border-radius: 0.2rem;
+  cursor: pointer;
+}
+main section.box1 .parent {
+  height: 70%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+}
+main section.box1 .parent .hero {
+  height: 60%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+main section.box1 .parent .hero .content {
+  height: 10%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  padding-left: 3rem;
+  color: white;
+  gap: 0.3rem;
+}
+main section.box1 .parent .hero .content #lava {
+  font-size: 4rem;
+  font-weight: bold;
+}
+main section.box1 .parent .hero .content #black {
+  font-weight: 300;
+  opacity: 0.7;
+}
+main section.box1 .parent .hero .footer {
+  margin-top: 5.5rem;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  padding-top: 2rem;
+  gap: 1rem;
+}
+main section.box1 .parent .hero .footer .store {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+main section.box1 .parent .hero .footer .store h1 {
+  font-size: 2rem;
+  font-weight: lighter;
+}
+main section.box1 .parent .hero .footer .store h4 {
+  opacity: 0.5;
+  font-weight: 100;
+  font-size: 0.8rem;
+}
+main section.box1 .parent .hero .footer .store #line {
+  height: 1px;
+  width: 2rem;
+  border: 2px solid white;
+  margin-top: 1rem;
+  opacity: 0.5;
+}
+main section.box1 .parent .hero .footer .c {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin-top: 3rem;
+  max-width: 500px;
+}
+main section.box1 .parent .hero .footer .c p {
+  opacity: 0.5;
+  line-height: 1.2rem;
+}
+main section.box2 {
+  height: 160%;
+  width: 100%;
+  font-family: yash;
+  background-color: rgb(47, 47, 49);
+}
+main section.box2 .view1 {
+  padding: 2rem;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: 1rem;
+}
+main section.box2 .view1 h1 {
+  color: white;
+}
+main section.box2 .view1 p {
+  opacity: 0.5;
+  color: white;
+  font-weight: 100;
+  font-size: 1rem;
+}
+main section.box2 .view1 #line1 {
+  height: 1px;
+  width: 2rem;
+  border: 2px solid white;
+  opacity: 0.5;
+}
+main section.box2 .view1 .image {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+}
+main section.box2 .view1 .image #card1 {
+  width: 90%;
+  height: 60%;
+  background-image: url("./img1.jpg");
+  background-position: center;
+  background-size: cover;
+  border-radius: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 1rem;
+  box-shadow: rgb(15, 15, 15) 0px 19px 38px, rgba(4, 4, 4, 0.92) 0px 15px 12px;
+}
+main section.box2 .view1 .image #card1 p {
+  opacity: 0.9;
+}
+main section.box2 .view1 .image #card2 {
+  width: 90%;
+  height: 60%;
+  background-image: url("./Rubik/pexels-jeremy-bishop-1260133-2422914.jpg");
+  background-position: center;
+  background-size: cover;
+  border-radius: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 1rem;
+  box-shadow: rgb(15, 15, 15) 0px 19px 38px, rgba(16, 11, 11, 0.92) 0px 15px 12px;
+}
+main section.box2 .view1 .image #card2 p {
+  opacity: 0.9;
+}
+main section.box2 .view1 .image #card3 {
+  width: 90%;
+  height: 60%;
+  background-image: url("./breathtaking-view-natural-beach-landscape (1).jpg");
+  background-position: center;
+  background-size: cover;
+  border-radius: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 1rem;
+  box-shadow: rgb(11, 11, 11) 0px 19px 38px, rgba(6, 6, 6, 0.92) 0px 15px 12px;
+}
+main section.box2 .view1 .image #card3 p {
+  opacity: 0.9;
+}
+main section.box3 {
+  height: 50%;
+  width: 100%;
+  background-color: rgb(33, 33, 34);
+  display: flex;
+  flex-direction: column;
+  font-family: yash;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+}
+main section.box3 .view2 {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+main section.box3 .view2 h1 {
+  color: white;
+  text-align: center;
+  font-size: 3rem;
+}
+main section.box3 .view2 p {
+  opacity: 1;
+  color: white;
+  font-weight: 100;
+  font-size: 1rem;
+  text-align: center;
+}
+main section.box3 .view2 #input {
+  padding: 1rem;
+  width: 70vw;
+  background-color: transparent;
+  border: 0.5px solid white;
+  border-radius: 0.5rem;
+  outline: none;
+  color: white;
+  font-size: 1rem;
+}
+main section.box3 .view2 #submit {
+  color: white;
+  width: 70vw;
+  padding: 1rem 1.2rem;
+  border: 1px solid white;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  text-align: center;
+}
+main footer {
+  height: 20%;
+  width: 100%;
+  background-color: rgb(47, 47, 49);
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  font-family: yash;
+  align-items: center;
+  color: white;
+}
+main footer #l {
+  display: none;
+}
+main footer #about {
+  display: flex;
+  text-align: center;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+@media (min-width: 900px) {
+  main section.box2 {
+    height: 100%;
+  }
+  main section.box2 .view1 .image {
+    flex-direction: row;
+  }
+  main section.box2 .view1 .image #card1, main section.box2 .view1 .image #card2, main section.box2 .view1 .image #card3 {
+    height: 90%;
+    width: 30%;
+  }
+  main section.box3 .view2 #input {
+    width: 40vw;
+  }
+  main section.box3 .view2 #submit {
+    width: 20vw;
+  }
+  main footer .view3 {
+    padding: 2rem;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  main footer .view3 #l {
+    display: flex;
+    font-size: 3rem;
+  }
+  main footer .view3 #about {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5rem;
+    font-weight: 100;
+    font-size: 0.7rem;
+    color: white;
+  }
+}/*# sourceMappingURL=ocean.css.map */
